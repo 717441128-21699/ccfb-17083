@@ -13,6 +13,13 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
+*.log
+tmp-*.mjs
+tmp-*.js
+tmp-*.ts
+*.png
+!public/**/*.png
 __pycache__/
 .venv/
 venv/
