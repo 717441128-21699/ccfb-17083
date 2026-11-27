@@ -1,0 +1,24 @@
+{
+  "name": "diabolo-master",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck:test": "tsc -p tsconfig.test.json --noEmit",
+    "preview": "vite preview",
+    "test": "node --import tsx --test src/**/*.test.ts",
+    "sim": "node --import tsx src/physics/e2e.sim.ts"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.169.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
